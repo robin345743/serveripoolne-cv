@@ -53,6 +53,8 @@ body {
     height: auto;
     aspect-ratio: 1/1;
     border-radius: 50%;
+    object-fit: cover;
+    transition: opacity 0.4s ease-in-out;
 }
 
 .contacts, .education, .languages {
@@ -157,11 +159,11 @@ header h1 {
     }
     
     .image-container {
-        background-color: var(--primary-color);
         grid-column: 1/2;
         grid-row: 3/4;
         text-align: left;
         padding: 1rem 0.5rem 1rem 1rem;
+        z-index: 2;
     } 
     
     .image-container img {
@@ -169,11 +171,13 @@ header h1 {
     }
 
     .contacts {
+        background-color: var(--primary-color);
         grid-column: 1/2;
         grid-row: 3/4;
         color: var(--background-light-color);
         text-align: left;
         padding: 4rem 0rem 0rem 50%;
+        margin: 1rem 0;
     }
 
     .short-description {
