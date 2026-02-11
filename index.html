@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juku Juurikas CV</title>
+    <title>CV</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
 
         <header>
 
-            <h1>Juku Juurikas</h1>
+            <h1><span id="fname"></span> <span  id="lname"></span> </h1>
             <p class="job-title">Autotehnik</p>
 
             <div class="short-description">
@@ -30,9 +30,10 @@
                 </div>
 
                 <div class="contacts">
+                    <p>Vanus: <span id="age"></span></p>
                     <p>Elukoht: Tallinn</p>
                     <p>Tel: +372 54541010</p>
-                    <p>e-mail: juku.juurikas@gmail.com</p>
+                    <p>e-mail: <span id="mail"></span></p>
 
                 </div>
 
@@ -110,6 +111,7 @@
     </div>
 
     <script src="app.js"></script>
+    <script src="profile.js"></script>
 
 </body>
 </html>
