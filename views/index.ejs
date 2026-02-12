@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div class="container">
+
+        <header>
+
+            <h1><%= cv.fname %> <%= cv.lname %></h1>
+            <p class="job-title"><%= cv.jobtitle %></p>
+
+            <div class="short-description">
+              <p><%= cv.shortdescription %></p> 
+
+            </div>
+
+        </header>
+
+         <div class="sidebar">
+
+                <div class="image-container">
+                    <img src="images/1.png" alt="profile photo">
+
+                </div>
+
+                <div class="contacts">
+                    <p>Vanus: <%= cv.age %></p>
+                    <p>Elukoht: <%= cv.address %></p>
+                    <p>Tel: <%= cv.number %></p>
+                    <p>e-mail: <%= cv.mail %></p>
+
+                </div>
+
+                <div class="education">
+                    <h3 class="sidebar-title">Haridus</h3>
+                    <ul id="educationUl"><% cv.educationUl.forEach(school => { %>
+
+                       <li><%= school %></li> <%
+                    }) %>
+                
+                    </ul>
+
+                </div>
+
+                <div class="languages">
+                    <h3 class="sidebar-title">Keeled</h3>
+                    <ul id="languagesUl"><% cv.languagesUl.forEach(language => { %>
+
+                       <li><%= language %></li> <%
+                    }) %>
+                
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+        <div class="main">
+
+           
+            <div class="experience">
+                <div class="main-title-box">
+                    <h3 class="main-title"> Töö kogemus</h3>
+
+                </div>
+
+                <h4 class="experience-small-title"><%= cv.experience1title %></h4>
+
+                <ul id="experience1"><% cv.experience1.forEach(experience11 => { %>
+
+                       <li><%=experience11 %></li> <%
+                    }) %>
+                
+                    </ul>
+
+                <h4 class="experience-small-title"><%= cv.experience2title %></h4>
+                <ul id="experience2"><% cv.experience2.forEach(experience21 => { %>
+
+                       <li><%=experience21 %></li> <%
+                    }) %>
+                
+                    </ul>
+
+            </div>
+
+            <div class="projects">
+                <div class="main-title-box">
+                    <h3 class="main-title">Projektid</h3>
+                </div>
+
+                <ul id="projectsUl"><% cv.projectsUl.forEach(project => { %>
+
+                       <li><%=project %></li> <%
+                    }) %>
+                
+                    </ul>
+
+            </div>
+
+            <div class="skills">
+                <div class="main-title-box">
+                    <h3 class="main-title">Lisa kompetents</h3></div>
+                    <ul id="skillsUl"><% cv.skillsUl.forEach(skill => { %>
+
+                       <li><%=skill %></li> <%
+                    }) %>
+                
+                    </ul>
+               
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

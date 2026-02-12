@@ -124,7 +124,7 @@ header h1 {
     color: var(--secondary-color);
 }
 
-.experience li {
+.experience li, .projects li, .education li, .languages li {
     list-style: none;
 }
 
@@ -220,7 +220,7 @@ header h1 {
         margin: 0;
     }
 
-   .main-title, .experience ul, .projects p, .skills ul, .experience h4, .sidebar p, edu {
+   .main-title, .experience ul, .projects ul, .skills ul, .experience h4, .sidebar p, .education li, .languages li {
         margin-left: 1rem;
    }
 

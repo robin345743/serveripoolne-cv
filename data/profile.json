@@ -1,0 +1,42 @@
+{
+    "fname": "Juku",
+    "lname": "Juurikas",
+    "jobtitle" :"Autotehnik",
+    "shortdescription" :"Tehnilise taibuga autotehnik, kellel on huvi sõidukite hoolduse, remondi ja diagnostika vastu. Oskan töötada nii iseseisvalt kui meeskonnas ning pean oluliseks töökorraldust, ohutust ja kvaliteeti.",
+    
+    "age": 22,
+    "mail": "j.juurikas@gmail.com",
+    "address" :"Tallinn",
+    "number" :"+372 54541010",
+    "educationUl" : [
+        "Tallinna 32. Keskkool",
+        "TTHK",
+        "Tallinna Tehnikakõrgkool"],
+
+    "languagesUl" : [
+        "Eesti keel - emakeel",
+        "Inglise keel - B2",
+        "Vene keel - B1"],
+
+    "experience1title": "Autotöökoda - autotehniku praktikant",
+    "experience1": [
+        "Teostasin sõidukite hooldus- ja remonditöid juhendaja juhendamisel.",
+        "Vahetasin pidureid, filtreid ja õlisid.",
+        "Aitasin kaasa töökoja korrashoiule ja töövahendite hooldamisele."],
+
+    "experience2title": "Autopesula",
+    "experience2":[ 
+        "Sõidukite sise- ja välispesu.",
+        "Töövahendite ja seadmete hooldus.",
+        "Klienditeeninduse põhitõdede omandamine."],
+
+    "projectsUl": [
+        "Hobiauto projekt - Teostasin mootori täieliku osandamise, puhastamise ja defekteerimise, et tuvastada kulunud komponendid."], 
+    
+    "skillsUl": [
+        "Erialased tarkvarad ja seadmed: sõidukite diagnostikaseadmete (nt Bosch KTS, Autocom, Ross-Tech) kasutamise oskus.",
+        "Tehniliste andmebaaside (nt Autodata, HaynesPro) käsitlemine remondijuhiste leidmiseks.",
+        "B-kategooria juhtimisõigus.",
+        "Keevitustööde baasteadmised ja lukksepavõtted."]
+    
+}
